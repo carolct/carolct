@@ -8,7 +8,7 @@ I'm a **Staff Software Engineer / R&D Manager** and **Autonomous Systems Archite
 - 🌐 **Website**: [carolct.github.io](https://carolct.github.io/)
 - 💼 **LinkedIn**: [Carol Chan](https://www.linkedin.com/in/carolchoutun/)
 - 🎓 **Google Scholar**: [Profile](https://scholar.google.com/citations?user=3yH9i58AAAAJ)
-<!-- - 📄 **Resume**: [View PDF](https://carolct.github.io/resume/Chiao-Tung%20Chan_Resume.pdf) -->
+- 📄 **Resume**: [View PDF](https://carolct.github.io/resume/Chiao-Tung%20Chan_Resume.pdf)
 
 ## 📊 GitHub Stats
 
