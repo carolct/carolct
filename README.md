@@ -1,6 +1,6 @@
 ## 👋 Hello! I'm Chiao-Tung (Carol) Chan ![](https://komarev.com/ghpvc/?username=carolct)
 
-I'm a **Staff Software Engineer / R&D Manager** and **Autonomous Systems Architect** — **ISO 26262 (AFSP) certified**, with 7+ years spanning algorithm design (**Localization & Tracking**) to low-level **Edge AI & compute** optimization. Most recently I led the Self-Driving Vehicle Department's R&D at [ITRI](https://www.itri.org.tw/english/), building 0-to-1 autonomous driving systems and deploying **Visual-Inertial Localization** & **Sensor Fusion** pipelines in international testing fields. Currently open to relocation (incl. Mountain View / San Francisco).
+I'm a **Staff Software Engineer / R&D Manager** and **Autonomous Systems Architect** — **ISO 26262 (AFSP) certified**, with 7+ years spanning algorithm design (**Localization & Tracking**) to low-level **Edge AI & compute** optimization. Most recently I led the Self-Driving Vehicle Department's R&D at [ITRI](https://www.itri.org.tw/english/), building 0-to-1 autonomous driving systems and deploying **Visual-Inertial Localization** & **Sensor Fusion** pipelines in international testing fields. Currently based in San Francisco, CA.
 
 ## 🤝 Let's Connect
 
